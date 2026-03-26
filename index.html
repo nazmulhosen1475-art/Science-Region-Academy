@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Region Academy | Learn Science Easily</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Hind Siliguri', sans-serif; }
+        body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+
+        /* Navigation */
+        nav {
+            background: #0d47a1;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        .logo { color: white; font-size: 1.6rem; font-weight: 700; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 20px; font-weight: 600; }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(13, 71, 161, 0.85), rgba(13, 71, 161, 0.85)), 
+                        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            padding: 100px 20px;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .btn-youtube {
+            background: #ff0000;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 700;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .btn-youtube:hover { background: #cc0000; transform: scale(1.05); }
+
+        /* Info Section */
+        .container { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        .course-alert {
+            background: #fff3cd;
+            border-left: 6px solid #ffc107;
+            padding: 20px;
+            margin-bottom: 40px;
+            border-radius: 8px;
+        }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center; }
+        .card h3 { color: #0d47a1; margin-bottom: 15px; }
+
+        footer { background: #212121; color: #aaa; text-align: center; padding: 40px 20px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Science Region Academy</div>
+        <div class="nav-links">
+            <a href="#">হোম</a>
+            <a href="#courses">কোর্সসমূহ</a>
+            <a href="https://youtube.com/@scienceregion-h5y" target="_blank">ইউটিউব</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>বিজ্ঞান ও গণিতের সহজ সমাধান</h1>
+        <p>SSC ২০২৬ পরীক্ষার্থীদের জন্য বিশেষ প্রস্তুতিমূলক ক্লাসসমূহ এখন আমাদের প্ল্যাটফর্মে।</p>
+        <a href="https://youtube.com/@scienceregion-h5y" class="btn-youtube" target="_blank">সাবস্ক্রাইব করুন</a>
+    </section>
+
+    <div class="container">
+        <div class="course-alert">
+            <h2>📢 বিশেষ ঘোষণা</h2>
+            <p>আমাদের <strong>Free Math Course for SSC-2026</strong> শুরু হচ্ছে আগামী <strong>২৫ শে মার্চ, ২০২৬</strong> থেকে। বিস্তারিত জানতে আমাদের ইউটিউব চ্যানেলে যুক্ত থাকুন।</p>
+        </div>
+
+        <h2 id="courses" style="text-align:center; margin-bottom:30px; color:#0d4
